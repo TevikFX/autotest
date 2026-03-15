@@ -1,0 +1,520 @@
+2026-03-15 14:22:09,187 - httpbin_tests - INFO - ============================================================
+2026-03-15 14:22:09,188 - httpbin_tests - INFO - НАЧАЛО ТЕСТОВОЙ СЕССИИ
+2026-03-15 14:22:09,188 - httpbin_tests - INFO - ============================================================
+2026-03-15 14:22:09,189 - httpbin_tests - INFO - 
+--- ЗАПУСК ТЕСТА: test_get[params0] ---
+2026-03-15 14:22:09,189 - httpbin_tests - INFO - Модуль: test_http_verbs
+2026-03-15 14:22:09,197 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): httpbin.org:443
+2026-03-15 14:22:10,050 - urllib3.connectionpool - DEBUG - https://httpbin.org:443 "GET /get?key1=value1 HTTP/1.1" 200 349
+2026-03-15 14:22:10,050 - httpbin_tests - DEBUG - 
+            --- ЗАПРОС ---
+            GET https://httpbin.org/get?key1=value1
+            Заголовки: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive'}
+            Тело: Нет тела
+            
+            --- ОТВЕТ ---
+            Статус: 200
+            Заголовки: {'Date': 'Sun, 15 Mar 2026 11:23:25 GMT', 'Content-Type': 'application/json', 'Content-Length': '349', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'}
+            Тело: {
+  "args": {
+    "key1": "value1"
+  }, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, zstd", 
+    "Host": "httpbin.org", 
+    "User-Agent": "python-requests/2.32.5", 
+    "X-Amzn-Trace-Id": "Root=1-69b696ad-350993064dc87e4c421c2878"
+  }, 
+  "origin": "5.228.118.248", 
+...
+            
+2026-03-15 14:22:10,110 - httpbin_tests - INFO - --- ТЕСТ ПРОВАЛЕН: test_get[params0] ---
+
+2026-03-15 14:22:10,112 - httpbin_tests - INFO - 
+--- ЗАПУСК ТЕСТА: test_get[params1] ---
+2026-03-15 14:22:10,113 - httpbin_tests - INFO - Модуль: test_http_verbs
+2026-03-15 14:22:10,941 - urllib3.connectionpool - DEBUG - https://httpbin.org:443 "GET /get?search=query&page=1&limit=10 HTTP/1.1" 200 405
+2026-03-15 14:22:10,942 - httpbin_tests - DEBUG - 
+            --- ЗАПРОС ---
+            GET https://httpbin.org/get?search=query&page=1&limit=10
+            Заголовки: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive'}
+            Тело: Нет тела
+            
+            --- ОТВЕТ ---
+            Статус: 200
+            Заголовки: {'Date': 'Sun, 15 Mar 2026 11:23:26 GMT', 'Content-Type': 'application/json', 'Content-Length': '405', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'}
+            Тело: {
+  "args": {
+    "limit": "10", 
+    "page": "1", 
+    "search": "query"
+  }, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, zstd", 
+    "Host": "httpbin.org", 
+    "User-Agent": "python-requests/2.32.5", 
+    "X-Amzn-Trace-Id": "Root=1-69b696ad-3a561f6a1b5c5b5b0749359...
+            
+2026-03-15 14:22:10,949 - httpbin_tests - INFO - --- ТЕСТ ПРОВАЛЕН: test_get[params1] ---
+
+2026-03-15 14:22:10,953 - httpbin_tests - INFO - 
+--- ЗАПУСК ТЕСТА: test_get[params2] ---
+2026-03-15 14:22:10,954 - httpbin_tests - INFO - Модуль: test_http_verbs
+2026-03-15 14:22:11,249 - urllib3.connectionpool - DEBUG - https://httpbin.org:443 "GET /get?empty= HTTP/1.1" 200 339
+2026-03-15 14:22:11,250 - httpbin_tests - DEBUG - 
+            --- ЗАПРОС ---
+            GET https://httpbin.org/get?empty=
+            Заголовки: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive'}
+            Тело: Нет тела
+            
+            --- ОТВЕТ ---
+            Статус: 200
+            Заголовки: {'Date': 'Sun, 15 Mar 2026 11:23:26 GMT', 'Content-Type': 'application/json', 'Content-Length': '339', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'}
+            Тело: {
+  "args": {
+    "empty": ""
+  }, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, zstd", 
+    "Host": "httpbin.org", 
+    "User-Agent": "python-requests/2.32.5", 
+    "X-Amzn-Trace-Id": "Root=1-69b696ae-22a565b66a747547180c76ed"
+  }, 
+  "origin": "5.228.118.248", 
+  "ur...
+            
+2026-03-15 14:22:11,256 - httpbin_tests - INFO - --- ТЕСТ ПРОВАЛЕН: test_get[params2] ---
+
+2026-03-15 14:22:11,259 - httpbin_tests - INFO - 
+--- ЗАПУСК ТЕСТА: test_get[params3] ---
+2026-03-15 14:22:11,259 - httpbin_tests - INFO - Модуль: test_http_verbs
+2026-03-15 14:22:11,377 - urllib3.connectionpool - DEBUG - https://httpbin.org:443 "GET /get HTTP/1.1" 200 313
+2026-03-15 14:22:11,378 - httpbin_tests - DEBUG - 
+            --- ЗАПРОС ---
+            GET https://httpbin.org/get
+            Заголовки: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive'}
+            Тело: Нет тела
+            
+            --- ОТВЕТ ---
+            Статус: 200
+            Заголовки: {'Date': 'Sun, 15 Mar 2026 11:23:27 GMT', 'Content-Type': 'application/json', 'Content-Length': '313', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'}
+            Тело: {
+  "args": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, zstd", 
+    "Host": "httpbin.org", 
+    "User-Agent": "python-requests/2.32.5", 
+    "X-Amzn-Trace-Id": "Root=1-69b696af-55b1864b0cf484f170f05c49"
+  }, 
+  "origin": "5.228.118.248", 
+  "url": "https://httpbi...
+            
+2026-03-15 14:22:11,387 - httpbin_tests - INFO - --- ТЕСТ ПРОВАЛЕН: test_get[params3] ---
+
+2026-03-15 14:22:11,393 - httpbin_tests - INFO - 
+--- ЗАПУСК ТЕСТА: test_post_json[json_data0] ---
+2026-03-15 14:22:11,393 - httpbin_tests - INFO - Модуль: test_http_verbs
+2026-03-15 14:22:11,512 - urllib3.connectionpool - DEBUG - https://httpbin.org:443 "POST /post HTTP/1.1" 200 516
+2026-03-15 14:22:11,512 - httpbin_tests - DEBUG - 
+            --- ЗАПРОС ---
+            POST https://httpbin.org/post
+            Заголовки: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '27', 'Content-Type': 'application/json'}
+            Тело: b'{"name": "John", "age": 30}'
+            
+            --- ОТВЕТ ---
+            Статус: 200
+            Заголовки: {'Date': 'Sun, 15 Mar 2026 11:23:27 GMT', 'Content-Type': 'application/json', 'Content-Length': '516', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'}
+            Тело: {
+  "args": {}, 
+  "data": "{\"name\": \"John\", \"age\": 30}", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, zstd", 
+    "Content-Length": "27", 
+    "Content-Type": "application/json", 
+    "Host": "httpbin.org", 
+    "User-Agent": "pyt...
+            
+2026-03-15 14:22:11,519 - httpbin_tests - INFO - --- ТЕСТ ПРОВАЛЕН: test_post_json[json_data0] ---
+
+2026-03-15 14:22:11,521 - httpbin_tests - INFO - 
+--- ЗАПУСК ТЕСТА: test_post_json[json_data1] ---
+2026-03-15 14:22:11,522 - httpbin_tests - INFO - Модуль: test_http_verbs
+2026-03-15 14:22:11,640 - urllib3.connectionpool - DEBUG - https://httpbin.org:443 "POST /post HTTP/1.1" 200 558
+2026-03-15 14:22:11,641 - httpbin_tests - DEBUG - 
+            --- ЗАПРОС ---
+            POST https://httpbin.org/post
+            Заголовки: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '36', 'Content-Type': 'application/json'}
+            Тело: b'{"items": [1, 2, 3], "active": true}'
+            
+            --- ОТВЕТ ---
+            Статус: 200
+            Заголовки: {'Date': 'Sun, 15 Mar 2026 11:23:27 GMT', 'Content-Type': 'application/json', 'Content-Length': '558', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'}
+            Тело: {
+  "args": {}, 
+  "data": "{\"items\": [1, 2, 3], \"active\": true}", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, zstd", 
+    "Content-Length": "36", 
+    "Content-Type": "application/json", 
+    "Host": "httpbin.org", 
+    "User-Agent...
+            
+2026-03-15 14:22:11,645 - httpbin_tests - INFO - --- ТЕСТ ПРОВАЛЕН: test_post_json[json_data1] ---
+
+2026-03-15 14:22:11,648 - httpbin_tests - INFO - 
+--- ЗАПУСК ТЕСТА: test_post_json[json_data2] ---
+2026-03-15 14:22:11,648 - httpbin_tests - INFO - Модуль: test_http_verbs
+2026-03-15 14:22:11,765 - urllib3.connectionpool - DEBUG - https://httpbin.org:443 "POST /post HTTP/1.1" 200 525
+2026-03-15 14:22:11,766 - httpbin_tests - DEBUG - 
+            --- ЗАПРОС ---
+            POST https://httpbin.org/post
+            Заголовки: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '28', 'Content-Type': 'application/json'}
+            Тело: b'{"nested": {"key": "value"}}'
+            
+            --- ОТВЕТ ---
+            Статус: 200
+            Заголовки: {'Date': 'Sun, 15 Mar 2026 11:23:27 GMT', 'Content-Type': 'application/json', 'Content-Length': '525', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'}
+            Тело: {
+  "args": {}, 
+  "data": "{\"nested\": {\"key\": \"value\"}}", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, zstd", 
+    "Content-Length": "28", 
+    "Content-Type": "application/json", 
+    "Host": "httpbin.org", 
+    "User-Agent": "py...
+            
+2026-03-15 14:22:11,772 - httpbin_tests - INFO - --- ТЕСТ ПРОВАЛЕН: test_post_json[json_data2] ---
+
+2026-03-15 14:22:11,776 - httpbin_tests - INFO - 
+--- ЗАПУСК ТЕСТА: test_post_json[json_data3] ---
+2026-03-15 14:22:11,777 - httpbin_tests - INFO - Модуль: test_http_verbs
+2026-03-15 14:22:12,264 - urllib3.connectionpool - DEBUG - https://httpbin.org:443 "POST /post HTTP/1.1" 200 479
+2026-03-15 14:22:12,265 - httpbin_tests - DEBUG - 
+            --- ЗАПРОС ---
+            POST https://httpbin.org/post
+            Заголовки: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '13', 'Content-Type': 'application/json'}
+            Тело: b'{"empty": {}}'
+            
+            --- ОТВЕТ ---
+            Статус: 200
+            Заголовки: {'Date': 'Sun, 15 Mar 2026 11:23:27 GMT', 'Content-Type': 'application/json', 'Content-Length': '479', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'}
+            Тело: {
+  "args": {}, 
+  "data": "{\"empty\": {}}", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, zstd", 
+    "Content-Length": "13", 
+    "Content-Type": "application/json", 
+    "Host": "httpbin.org", 
+    "User-Agent": "python-requests/2.32....
+            
+2026-03-15 14:22:12,271 - httpbin_tests - INFO - --- ТЕСТ ПРОВАЛЕН: test_post_json[json_data3] ---
+
+2026-03-15 14:22:12,273 - httpbin_tests - INFO - 
+--- ЗАПУСК ТЕСТА: test_post_form[form_data0] ---
+2026-03-15 14:22:12,274 - httpbin_tests - INFO - Модуль: test_http_verbs
+2026-03-15 14:22:12,661 - urllib3.connectionpool - DEBUG - https://httpbin.org:443 "POST /post HTTP/1.1" 200 490
+2026-03-15 14:22:12,661 - httpbin_tests - DEBUG - 
+            --- ЗАПРОС ---
+            POST https://httpbin.org/post
+            Заголовки: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '13', 'Content-Type': 'application/x-www-form-urlencoded'}
+            Тело: field1=value1
+            
+            --- ОТВЕТ ---
+            Статус: 200
+            Заголовки: {'Date': 'Sun, 15 Mar 2026 11:23:28 GMT', 'Content-Type': 'application/json', 'Content-Length': '490', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'}
+            Тело: {
+  "args": {}, 
+  "data": "", 
+  "files": {}, 
+  "form": {
+    "field1": "value1"
+  }, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, zstd", 
+    "Content-Length": "13", 
+    "Content-Type": "application/x-www-form-urlencoded", 
+    "Host": "httpbin.org", 
+    "User-Ag...
+            
+2026-03-15 14:22:12,667 - httpbin_tests - INFO - --- ТЕСТ ПРОВАЛЕН: test_post_form[form_data0] ---
+
+2026-03-15 14:22:12,669 - httpbin_tests - INFO - 
+--- ЗАПУСК ТЕСТА: test_post_form[form_data1] ---
+2026-03-15 14:22:12,670 - httpbin_tests - INFO - Модуль: test_http_verbs
+2026-03-15 14:22:12,796 - urllib3.connectionpool - DEBUG - https://httpbin.org:443 "POST /post HTTP/1.1" 200 517
+2026-03-15 14:22:12,797 - httpbin_tests - DEBUG - 
+            --- ЗАПРОС ---
+            POST https://httpbin.org/post
+            Заголовки: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '29', 'Content-Type': 'application/x-www-form-urlencoded'}
+            Тело: username=test&password=secret
+            
+            --- ОТВЕТ ---
+            Статус: 200
+            Заголовки: {'Date': 'Sun, 15 Mar 2026 11:23:28 GMT', 'Content-Type': 'application/json', 'Content-Length': '517', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'}
+            Тело: {
+  "args": {}, 
+  "data": "", 
+  "files": {}, 
+  "form": {
+    "password": "secret", 
+    "username": "test"
+  }, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, zstd", 
+    "Content-Length": "29", 
+    "Content-Type": "application/x-www-form-urlencoded", 
+    "Host": "...
+            
+2026-03-15 14:22:12,805 - httpbin_tests - INFO - --- ТЕСТ ПРОВАЛЕН: test_post_form[form_data1] ---
+
+2026-03-15 14:22:12,808 - httpbin_tests - INFO - 
+--- ЗАПУСК ТЕСТА: test_post_form[form_data2] ---
+2026-03-15 14:22:12,809 - httpbin_tests - INFO - Модуль: test_http_verbs
+2026-03-15 14:22:12,928 - urllib3.connectionpool - DEBUG - https://httpbin.org:443 "POST /post HTTP/1.1" 200 520
+2026-03-15 14:22:12,928 - httpbin_tests - DEBUG - 
+            --- ЗАПРОС ---
+            POST https://httpbin.org/post
+            Заголовки: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '25', 'Content-Type': 'application/x-www-form-urlencoded'}
+            Тело: multi=value1&multi=value2
+            
+            --- ОТВЕТ ---
+            Статус: 200
+            Заголовки: {'Date': 'Sun, 15 Mar 2026 11:23:28 GMT', 'Content-Type': 'application/json', 'Content-Length': '520', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'}
+            Тело: {
+  "args": {}, 
+  "data": "", 
+  "files": {}, 
+  "form": {
+    "multi": [
+      "value1", 
+      "value2"
+    ]
+  }, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, zstd", 
+    "Content-Length": "25", 
+    "Content-Type": "application/x-www-form-urlencoded", 
+    "Host"...
+            
+2026-03-15 14:22:12,934 - httpbin_tests - INFO - --- ТЕСТ ПРОВАЛЕН: test_post_form[form_data2] ---
+
+2026-03-15 14:22:12,938 - httpbin_tests - INFO - 
+--- ЗАПУСК ТЕСТА: test_post_form[form_data3] ---
+2026-03-15 14:22:12,938 - httpbin_tests - INFO - Модуль: test_http_verbs
+2026-03-15 14:22:13,380 - urllib3.connectionpool - DEBUG - https://httpbin.org:443 "POST /post HTTP/1.1" 200 405
+2026-03-15 14:22:13,380 - httpbin_tests - DEBUG - 
+            --- ЗАПРОС ---
+            POST https://httpbin.org/post
+            Заголовки: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '0'}
+            Тело: Нет тела
+            
+            --- ОТВЕТ ---
+            Статус: 200
+            Заголовки: {'Date': 'Sun, 15 Mar 2026 11:23:29 GMT', 'Content-Type': 'application/json', 'Content-Length': '405', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'}
+            Тело: {
+  "args": {}, 
+  "data": "", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, zstd", 
+    "Content-Length": "0", 
+    "Host": "httpbin.org", 
+    "User-Agent": "python-requests/2.32.5", 
+    "X-Amzn-Trace-Id": "Root=1-69b696b0-57022d205d76...
+            
+2026-03-15 14:22:13,387 - httpbin_tests - INFO - --- ТЕСТ ПРОВАЛЕН: test_post_form[form_data3] ---
+
+2026-03-15 14:22:13,390 - httpbin_tests - INFO - 
+--- ЗАПУСК ТЕСТА: test_put[put_data0] ---
+2026-03-15 14:22:13,391 - httpbin_tests - INFO - Модуль: test_http_verbs
+2026-03-15 14:22:13,691 - urllib3.connectionpool - DEBUG - https://httpbin.org:443 "PUT /put HTTP/1.1" 200 517
+2026-03-15 14:22:13,692 - httpbin_tests - DEBUG - 
+            --- ЗАПРОС ---
+            PUT https://httpbin.org/put
+            Заголовки: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '28', 'Content-Type': 'application/json'}
+            Тело: b'{"id": 1, "name": "Updated"}'
+            
+            --- ОТВЕТ ---
+            Статус: 200
+            Заголовки: {'Date': 'Sun, 15 Mar 2026 11:23:29 GMT', 'Content-Type': 'application/json', 'Content-Length': '517', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'}
+            Тело: {
+  "args": {}, 
+  "data": "{\"id\": 1, \"name\": \"Updated\"}", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, zstd", 
+    "Content-Length": "28", 
+    "Content-Type": "application/json", 
+    "Host": "httpbin.org", 
+    "User-Agent": "py...
+            
+2026-03-15 14:22:13,698 - httpbin_tests - INFO - --- ТЕСТ ПРОВАЛЕН: test_put[put_data0] ---
+
+2026-03-15 14:22:13,702 - httpbin_tests - INFO - 
+--- ЗАПУСК ТЕСТА: test_put[put_data1] ---
+2026-03-15 14:22:13,702 - httpbin_tests - INFO - Модуль: test_http_verbs
+2026-03-15 14:22:13,820 - urllib3.connectionpool - DEBUG - https://httpbin.org:443 "PUT /put HTTP/1.1" 200 494
+2026-03-15 14:22:13,821 - httpbin_tests - DEBUG - 
+            --- ЗАПРОС ---
+            PUT https://httpbin.org/put
+            Заголовки: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '20', 'Content-Type': 'application/json'}
+            Тело: b'{"status": "active"}'
+            
+            --- ОТВЕТ ---
+            Статус: 200
+            Заголовки: {'Date': 'Sun, 15 Mar 2026 11:23:29 GMT', 'Content-Type': 'application/json', 'Content-Length': '494', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'}
+            Тело: {
+  "args": {}, 
+  "data": "{\"status\": \"active\"}", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, zstd", 
+    "Content-Length": "20", 
+    "Content-Type": "application/json", 
+    "Host": "httpbin.org", 
+    "User-Agent": "python-reque...
+            
+2026-03-15 14:22:13,835 - httpbin_tests - INFO - --- ТЕСТ ПРОВАЛЕН: test_put[put_data1] ---
+
+2026-03-15 14:22:13,841 - httpbin_tests - INFO - 
+--- ЗАПУСК ТЕСТА: test_put[put_data2] ---
+2026-03-15 14:22:13,843 - httpbin_tests - INFO - Модуль: test_http_verbs
+2026-03-15 14:22:14,145 - urllib3.connectionpool - DEBUG - https://httpbin.org:443 "PUT /put HTTP/1.1" 200 520
+2026-03-15 14:22:14,146 - httpbin_tests - DEBUG - 
+            --- ЗАПРОС ---
+            PUT https://httpbin.org/put
+            Заголовки: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '26', 'Content-Type': 'application/json'}
+            Тело: b'{"data": {"key": "value"}}'
+            
+            --- ОТВЕТ ---
+            Статус: 200
+            Заголовки: {'Date': 'Sun, 15 Mar 2026 11:23:29 GMT', 'Content-Type': 'application/json', 'Content-Length': '520', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'}
+            Тело: {
+  "args": {}, 
+  "data": "{\"data\": {\"key\": \"value\"}}", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, zstd", 
+    "Content-Length": "26", 
+    "Content-Type": "application/json", 
+    "Host": "httpbin.org", 
+    "User-Agent": "pyth...
+            
+2026-03-15 14:22:14,154 - httpbin_tests - INFO - --- ТЕСТ ПРОВАЛЕН: test_put[put_data2] ---
+
+2026-03-15 14:22:14,156 - httpbin_tests - INFO - 
+--- ЗАПУСК ТЕСТА: test_patch[patch_data0] ---
+2026-03-15 14:22:14,156 - httpbin_tests - INFO - Модуль: test_http_verbs
+2026-03-15 14:22:14,273 - urllib3.connectionpool - DEBUG - https://httpbin.org:443 "PATCH /patch HTTP/1.1" 200 500
+2026-03-15 14:22:14,275 - httpbin_tests - DEBUG - 
+            --- ЗАПРОС ---
+            PATCH https://httpbin.org/patch
+            Заголовки: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '22', 'Content-Type': 'application/json'}
+            Тело: b'{"field": "new_value"}'
+            
+            --- ОТВЕТ ---
+            Статус: 200
+            Заголовки: {'Date': 'Sun, 15 Mar 2026 11:23:29 GMT', 'Content-Type': 'application/json', 'Content-Length': '500', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'}
+            Тело: {
+  "args": {}, 
+  "data": "{\"field\": \"new_value\"}", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, zstd", 
+    "Content-Length": "22", 
+    "Content-Type": "application/json", 
+    "Host": "httpbin.org", 
+    "User-Agent": "python-req...
+            
+2026-03-15 14:22:14,283 - httpbin_tests - INFO - --- ТЕСТ ПРОВАЛЕН: test_patch[patch_data0] ---
+
+2026-03-15 14:22:14,286 - httpbin_tests - INFO - 
+--- ЗАПУСК ТЕСТА: test_patch[patch_data1] ---
+2026-03-15 14:22:14,287 - httpbin_tests - INFO - Модуль: test_http_verbs
+2026-03-15 14:22:14,404 - urllib3.connectionpool - DEBUG - https://httpbin.org:443 "PATCH /patch HTTP/1.1" 200 498
+2026-03-15 14:22:14,405 - httpbin_tests - DEBUG - 
+            --- ЗАПРОС ---
+            PATCH https://httpbin.org/patch
+            Заголовки: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '21', 'Content-Type': 'application/json'}
+            Тело: b'{"partial": "update"}'
+            
+            --- ОТВЕТ ---
+            Статус: 200
+            Заголовки: {'Date': 'Sun, 15 Mar 2026 11:23:30 GMT', 'Content-Type': 'application/json', 'Content-Length': '498', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'}
+            Тело: {
+  "args": {}, 
+  "data": "{\"partial\": \"update\"}", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, zstd", 
+    "Content-Length": "21", 
+    "Content-Type": "application/json", 
+    "Host": "httpbin.org", 
+    "User-Agent": "python-requ...
+            
+2026-03-15 14:22:14,415 - httpbin_tests - INFO - --- ТЕСТ ПРОВАЛЕН: test_patch[patch_data1] ---
+
+2026-03-15 14:22:14,419 - httpbin_tests - INFO - 
+--- ЗАПУСК ТЕСТА: test_delete ---
+2026-03-15 14:22:14,419 - httpbin_tests - INFO - Модуль: test_http_verbs
+2026-03-15 14:22:14,538 - urllib3.connectionpool - DEBUG - https://httpbin.org:443 "DELETE /delete HTTP/1.1" 200 407
+2026-03-15 14:22:14,539 - httpbin_tests - DEBUG - 
+            --- ЗАПРОС ---
+            DELETE https://httpbin.org/delete
+            Заголовки: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '0'}
+            Тело: Нет тела
+            
+            --- ОТВЕТ ---
+            Статус: 200
+            Заголовки: {'Date': 'Sun, 15 Mar 2026 11:23:30 GMT', 'Content-Type': 'application/json', 'Content-Length': '407', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'}
+            Тело: {
+  "args": {}, 
+  "data": "", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, zstd", 
+    "Content-Length": "0", 
+    "Host": "httpbin.org", 
+    "User-Agent": "python-requests/2.32.5", 
+    "X-Amzn-Trace-Id": "Root=1-69b696b2-36dbb4a31c7b...
+            
+2026-03-15 14:22:14,547 - httpbin_tests - INFO - --- ТЕСТ ПРОВАЛЕН: test_delete ---
+
+2026-03-15 14:22:14,548 - httpbin_tests - INFO - ============================================================
+2026-03-15 14:22:14,548 - httpbin_tests - INFO - ЗАВЕРШЕНИЕ ТЕСТОВОЙ СЕССИИ
+2026-03-15 14:22:14,548 - httpbin_tests - INFO - ============================================================

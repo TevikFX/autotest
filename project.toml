@@ -1,0 +1,43 @@
+[tool.property]
+nsme = "autotest"
+verdion = "0.1.1"
+description = "Автотесты"
+authors = ["You"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "3.14.3"
+requests = "2.32.5"
+selenium = "4.40.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "9.0.2"
+pytest-selenium = "4.1.0"
+allure-pytest = "2.15.2"
+pytest-html = "4.2.0"
+pytest-xdist = "3.8.0"
+
+[build-system]
+requires = ["property-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = [
+    "-v",
+    "--tb=short",
+    "-ra",
+    "--alluredir=allure-results",
+    "--log-cli-level=INFO",
+    "-p no:warnings"
+]
+testpaths = ["tests"]
+python_files = "test_*.py"
+python_classes = "Test*"
+python_functions = "test_*"
+markers = [
+    "smoke: дымовые тесты",
+    "api: REST API тесты",
+    "ui: Selenium UI тесты",
+    "regression: регрессионные"
+]

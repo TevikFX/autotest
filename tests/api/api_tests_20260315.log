@@ -1,0 +1,167 @@
+2026-03-15 14:50:50 [INFO] 
+################################################################################
+2026-03-15 14:50:50 [INFO] 🔬 STARTING TEST: test_get_users
+2026-03-15 14:50:50 [INFO] 📍 Test file: tests\api\test_http_verbs.py
+2026-03-15 14:50:50 [INFO] ################################################################################
+
+2026-03-15 14:50:50 [INFO] 
+================================================================================
+2026-03-15 14:50:50 [INFO] 🚀 REQUEST: GET https://httpbin.org/get
+2026-03-15 14:50:51 [INFO] 
+📥 RESPONSE: 200 OK
+2026-03-15 14:50:51 [DEBUG] Curl: curl -H 'User-Agent: python-requests/2.32.5' -H 'Accept-Encoding: gzip, deflate, zstd' -H 'Accept: */*' -H 'Connection: keep-alive' -H 'Content-Type: application/json' -H 'X-Test-ID: test_get_users' https://httpbin.org/get
+2026-03-15 14:50:51 [INFO] Time: 0.937s
+2026-03-15 14:50:51 [INFO] Headers: {
+  "Date": "Sun, 15 Mar 2026 11:52:07 GMT",
+  "Content-Type": "application/json",
+  "Content-Length": "390",
+  "Connection": "keep-alive",
+  "Server": "gunicorn/19.9.0",
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Credentials": "true"
+}
+2026-03-15 14:50:51 [INFO] Body: {
+  "args": {},
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "python-requests/2.32.5",
+    "X-Amzn-Trace-Id": "Root=1-69b69d67-48a79a5950e337c874f84f0a",
+    "X-Test-Id": "test_get_users"
+  },
+  "origin": "5.228.118.248",
+  "url": "https://httpbin.org/get"
+}
+2026-03-15 14:50:51 [INFO] ================================================================================
+
+2026-03-15 14:50:51 [INFO] 
+################################################################################
+2026-03-15 14:50:51 [INFO] ✅ FINISHED TEST: test_get_users
+2026-03-15 14:50:51 [INFO] ################################################################################
+
+2026-03-15 14:55:26 [INFO] 
+################################################################################
+2026-03-15 14:55:26 [INFO] 🔬 STARTING TEST: test_get_basic_auth
+2026-03-15 14:55:26 [INFO] 📍 Test file: tests\api\test_http_verbs.py
+2026-03-15 14:55:26 [INFO] ################################################################################
+
+2026-03-15 14:55:26 [INFO] 
+################################################################################
+2026-03-15 14:55:26 [INFO] ✅ FINISHED TEST: test_get_basic_auth
+2026-03-15 14:55:26 [INFO] ################################################################################
+
+2026-03-15 14:56:15 [INFO] 
+################################################################################
+2026-03-15 14:56:15 [INFO] 🔬 STARTING TEST: test_get_basic_auth
+2026-03-15 14:56:15 [INFO] 📍 Test file: tests\api\test_http_verbs.py
+2026-03-15 14:56:15 [INFO] ################################################################################
+
+2026-03-15 14:56:15 [INFO] 
+################################################################################
+2026-03-15 14:56:15 [INFO] ✅ FINISHED TEST: test_get_basic_auth
+2026-03-15 14:56:15 [INFO] ################################################################################
+
+2026-03-15 14:58:47 [INFO] 
+################################################################################
+2026-03-15 14:58:47 [INFO] 🔬 STARTING TEST: test_get_with_params
+2026-03-15 14:58:47 [INFO] 📍 Test file: tests\api\test_http_verbs.py
+2026-03-15 14:58:47 [INFO] ################################################################################
+
+2026-03-15 14:58:47 [INFO] 
+================================================================================
+2026-03-15 14:58:47 [INFO] 🚀 REQUEST: GET https://httpbin.org/get
+2026-03-15 14:58:47 [INFO] Query params: {
+  "user": "TTTT",
+  "password": "1234"
+}
+2026-03-15 14:58:48 [INFO] 
+📥 RESPONSE: 200 OK
+2026-03-15 14:58:48 [DEBUG] Curl: curl -H 'User-Agent: python-requests/2.32.5' -H 'Accept-Encoding: gzip, deflate, zstd' -H 'Accept: */*' -H 'Connection: keep-alive' -H 'Content-Type: application/json' -H 'X-Test-ID: test_get_with_params' 'https://httpbin.org/get?user=TTTT&password=1234'
+2026-03-15 14:58:48 [INFO] Time: 0.826s
+2026-03-15 14:58:48 [INFO] Headers: {
+  "Date": "Sun, 15 Mar 2026 12:00:04 GMT",
+  "Content-Type": "application/json",
+  "Content-Length": "467",
+  "Connection": "keep-alive",
+  "Server": "gunicorn/19.9.0",
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Credentials": "true"
+}
+2026-03-15 14:58:48 [INFO] Body: {
+  "args": {
+    "password": "1234",
+    "user": "TTTT"
+  },
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "python-requests/2.32.5",
+    "X-Amzn-Trace-Id": "Root=1-69b69f44-779d82945754c82a6bcd29c2",
+    "X-Test-Id": "test_get_with_params"
+  },
+  "origin": "5.228.118.248",
+  "url": "https://httpbin.org/get?user=TTTT&password=1234"
+}
+2026-03-15 14:58:48 [INFO] ================================================================================
+
+2026-03-15 14:58:48 [INFO] 
+################################################################################
+2026-03-15 14:58:48 [INFO] ✅ FINISHED TEST: test_get_with_params
+2026-03-15 14:58:48 [INFO] ################################################################################
+
+2026-03-15 15:00:43 [INFO] 
+################################################################################
+2026-03-15 15:00:43 [INFO] 🔬 STARTING TEST: test_get_digest_auth
+2026-03-15 15:00:43 [INFO] 📍 Test file: tests\api\test_http_verbs.py
+2026-03-15 15:00:43 [INFO] ################################################################################
+
+2026-03-15 15:00:43 [INFO] 
+================================================================================
+2026-03-15 15:00:43 [INFO] 🚀 REQUEST: GET https://httpbin.org/get
+2026-03-15 15:00:43 [INFO] Query params: {
+  "qop": "EEEE",
+  "user": "TTTT",
+  "password": "1234"
+}
+2026-03-15 15:00:43 [INFO] 
+📥 RESPONSE: 200 OK
+2026-03-15 15:00:43 [DEBUG] Curl: curl -H 'User-Agent: python-requests/2.32.5' -H 'Accept-Encoding: gzip, deflate, zstd' -H 'Accept: */*' -H 'Connection: keep-alive' -H 'Content-Type: application/json' -H 'X-Test-ID: test_get_digest_auth' 'https://httpbin.org/get?qop=EEEE&user=TTTT&password=1234'
+2026-03-15 15:00:43 [INFO] Time: 0.769s
+2026-03-15 15:00:43 [INFO] Headers: {
+  "Date": "Sun, 15 Mar 2026 12:01:59 GMT",
+  "Content-Type": "application/json",
+  "Content-Length": "496",
+  "Connection": "keep-alive",
+  "Server": "gunicorn/19.9.0",
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Credentials": "true"
+}
+2026-03-15 15:00:43 [INFO] Body: {
+  "args": {
+    "password": "1234",
+    "qop": "EEEE",
+    "user": "TTTT"
+  },
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "python-requests/2.32.5",
+    "X-Amzn-Trace-Id": "Root=1-69b69fb7-07e339ea26e53d944f7e46d4",
+    "X-Test-Id": "test_get_digest_auth"
+  },
+  "origin": "5.228.118.248",
+  "url": "https://httpbin.org/get?qop=EEEE&user=TTTT&password=1234"
+}
+2026-03-15 15:00:43 [INFO] ================================================================================
+
+2026-03-15 15:00:43 [INFO] 
+################################################################################
+2026-03-15 15:00:43 [INFO] ✅ FINISHED TEST: test_get_digest_auth
+2026-03-15 15:00:43 [INFO] ################################################################################
+
