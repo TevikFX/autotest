@@ -1,0 +1,117 @@
+2026-03-15 16:15:04 [INFO] 
+################################################################################
+2026-03-15 16:15:04 [INFO] 🔬 STARTING TEST: test_get_digest_auth
+2026-03-15 16:15:04 [INFO] 📍 Test file: tests\api\test_http_verbs.py
+2026-03-15 16:15:04 [INFO] ################################################################################
+
+2026-03-15 16:15:04 [INFO] 
+================================================================================
+2026-03-15 16:15:04 [INFO] 🚀 REQUEST: GET https://reqres.in/get
+2026-03-15 16:15:04 [INFO] Query params: {
+  "qop": "EEEE",
+  "user": "TTTT",
+  "password": "1234"
+}
+2026-03-15 16:15:05 [INFO] 
+📥 RESPONSE: 404 Not Found
+2026-03-15 16:15:05 [DEBUG] Curl: curl -H 'User-Agent: python-requests/2.32.5' -H 'Accept-Encoding: gzip, deflate, zstd' -H 'Accept: */*' -H 'Connection: keep-alive' -H 'Content-Type: application/json' -H 'X-Test-ID: test_get_digest_auth' 'https://reqres.in/get?qop=EEEE&user=TTTT&password=1234'
+2026-03-15 16:15:05 [INFO] Time: 0.543s
+2026-03-15 16:15:05 [INFO] Headers: {
+  "Date": "Sun, 15 Mar 2026 13:15:05 GMT",
+  "Content-Type": "text/html; charset=utf-8",
+  "Transfer-Encoding": "chunked",
+  "Connection": "keep-alive",
+  "Access-Control-Allow-Credentials": "true",
+  "Access-Control-Allow-Headers": "Origin, X-Requested-With, Content-Type, Accept, Authorization, x-api-key",
+  "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS",
+  "Access-Control-Allow-Origin": "http://localhost:5173",
+  "Nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Report-To": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=q99UvNOxqBvBhaY0zRdJSQVToTk1MtjNzxI9%2Fw27tKI%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1773580505\"}],\"max_age\":3600}",
+  "Reporting-Endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=q99UvNOxqBvBhaY0zRdJSQVToTk1MtjNzxI9%2Fw27tKI%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1773580505\"",
+  "Server": "cloudflare",
+  "Vary": "Origin",
+  "Via": "1.1 heroku-router",
+  "X-Content-Type-Options": "nosniff",
+  "X-Frame-Options": "DENY",
+  "X-Request-Id": "29e85d1b-bfa0-ac9d-cc2c-9b063566a09a",
+  "X-Xss-Protection": "1; mode=block",
+  "cf-cache-status": "DYNAMIC",
+  "Content-Encoding": "gzip",
+  "CF-RAY": "9dcbc8ec88357a98-FRA"
+}
+2026-03-15 16:15:05 [INFO] Body (preview): <!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- Google Tag Manager -->
+        <script>
+            ;(function (w, d, s, l, i) {
+                w[l] = w[l] || []
+                w[l].push({
+                    'gtm.start': new Date().getTime(),
+                    event: 'gtm.js',
+                })
+                var f = d.getElementsByTagName(s)[0],
+                    j = d.createElement(s),
+                    dl = l != 'dataLayer' ? '&l=' + l : ''
+                j.async = true
+ 
+2026-03-15 16:15:05 [INFO] ================================================================================
+
+2026-03-15 16:15:05 [INFO] 
+################################################################################
+2026-03-15 16:15:05 [INFO] ✅ FINISHED TEST: test_get_digest_auth
+2026-03-15 16:15:05 [INFO] ################################################################################
+
+2026-03-15 16:16:32 [INFO] 
+################################################################################
+2026-03-15 16:16:32 [INFO] 🔬 STARTING TEST: test_get_digest_auth
+2026-03-15 16:16:32 [INFO] 📍 Test file: tests\api\test_http_verbs.py
+2026-03-15 16:16:32 [INFO] ################################################################################
+
+2026-03-15 16:16:32 [INFO] 
+================================================================================
+2026-03-15 16:16:32 [INFO] 🚀 REQUEST: GET https://httpbin.org/get
+2026-03-15 16:16:32 [INFO] Query params: {
+  "qop": "EEEE",
+  "user": "TTTT",
+  "password": "1234"
+}
+2026-03-15 16:16:33 [INFO] 
+📥 RESPONSE: 200 OK
+2026-03-15 16:16:33 [DEBUG] Curl: curl -H 'User-Agent: python-requests/2.32.5' -H 'Accept-Encoding: gzip, deflate, zstd' -H 'Accept: */*' -H 'Connection: keep-alive' -H 'Content-Type: application/json' -H 'X-Test-ID: test_get_digest_auth' 'https://httpbin.org/get?qop=EEEE&user=TTTT&password=1234'
+2026-03-15 16:16:33 [INFO] Time: 0.810s
+2026-03-15 16:16:33 [INFO] Headers: {
+  "Date": "Sun, 15 Mar 2026 13:16:33 GMT",
+  "Content-Type": "application/json",
+  "Content-Length": "496",
+  "Connection": "keep-alive",
+  "Server": "gunicorn/19.9.0",
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Credentials": "true"
+}
+2026-03-15 16:16:33 [INFO] Body: {
+  "args": {
+    "password": "1234",
+    "qop": "EEEE",
+    "user": "TTTT"
+  },
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "python-requests/2.32.5",
+    "X-Amzn-Trace-Id": "Root=1-69b6b131-799f8e5d1de02d706bdb9678",
+    "X-Test-Id": "test_get_digest_auth"
+  },
+  "origin": "159.195.26.15",
+  "url": "https://httpbin.org/get?qop=EEEE&user=TTTT&password=1234"
+}
+2026-03-15 16:16:33 [INFO] ================================================================================
+
+2026-03-15 16:16:33 [INFO] 
+################################################################################
+2026-03-15 16:16:33 [INFO] ✅ FINISHED TEST: test_get_digest_auth
+2026-03-15 16:16:33 [INFO] ################################################################################
+
